@@ -1,2 +1,0 @@
-# SystemDesignPattern
-System Design Patterns
